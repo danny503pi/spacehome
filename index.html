@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpaceTravel | Turismo Espacial</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/css.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://cdn-icons-png.flaticon.com/512/3212/3212567.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
+               AstroVentures
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+                            Destinos
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="detalle.html">Luna Base Alpha</a></li>
+                            <li><a class="dropdown-item" href="detalle.html">Marte Colony</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="detalle.html">Estación Espacial</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Reservar</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar planeta..." aria-label="Search">
+                    <button class="btn btn-outline-info" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold">Descubre el Universo</h1>
+            <p class="lead mb-4">Viajes interplanetarios al alcance de tu mano. La aventura comienza aquí.</p>
+            <a href="detalle.html" class="btn btn-primary btn-lg px-4 me-md-2">Ver Destinos</a>
+            <a href="contacto.html" class="btn btn-outline-light btn-lg px-4">Contáctanos</a>
+        </div>
+    </header>
+
+    <div class="container my-5">
+        <h2 class="text-center mb-4">Nuestros Paquetes Más Populares</h2>
+        <div class="row">
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="C:\Users\Danny\Desktop\3 Tercer Año\Practica 1\BootStrap\Division de Resultados\img/Gravedad.jpg" class="card-img-top" alt="Luna">
+                    <div class="card-body">
+                        <br></br>
+                        <h5 class="card-title">Fin de semana en la Luna</h5>
+                        <p class="card-text">Disfruta de la gravedad cero y vistas increíbles de la Tierra.</p>
+                        <a href="detalle.html" class="btn btn-dark">Más info</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="C:\Users\Danny\Desktop\3 Tercer Año\Practica 1\BootStrap\Division de Resultados\img/Marte.jpg" class="card-img-top" alt="Marte">
+                    <div class="card-body">
+                        <h5 class="card-title">Expedición a Marte</h5>
+                        <p class="card-text">La experiencia definitiva. Visita el Monte Olimpo y los valles rojos.</p>
+                        <a href="detalle.html" class="btn btn-dark">Más info</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=500&q=60" class="card-img-top" alt="Orbita">
+                    <div class="card-body">
+                        <h5 class="card-title">Vuelta Orbital</h5>
+                        <p class="card-text">90 minutos, una vuelta al mundo. Ideal para principiantes.</p>
+                        <a href="detalle.html" class="btn btn-dark">Más info</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <p>&copy;  AstroVentures 2026</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

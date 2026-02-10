@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reserva tu Viaje | SpaceTravel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">
+                <img src="https://cdn-icons-png.flaticon.com/512/3212/3212567.png" alt="Logo" width="30" height="30" class="d-inline-block align-text-top">
+               AstroVentures
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menuPrincipal">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Destinos</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="detalle.html">Luna Base Alpha</a></li>
+                            <li><a class="dropdown-item" href="detalle.html">Marte Colony</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="contacto.html">Reservar</a></li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Buscar...">
+                    <button class="btn btn-outline-info" type="submit">Buscar</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5 pt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <h2 class="text-center mb-4">Formulario de Reserva</h2>
+                <div class="card shadow">
+                    <div class="card-body">
+                        
+                        <form>
+                            <div class="row mb-3">
+                                <label for="inputNombre" class="col-sm-3 col-form-label fw-bold">Nombre Completo</label>
+                                <div class="col-sm-9">
+                                    <input type="text" class="form-control" id="inputNombre" placeholder="Ej: Juan Pérez">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="inputEmail" class="col-sm-3 col-form-label fw-bold">Email</label>
+                                <div class="col-sm-9">
+                                    <input type="email" class="form-control" id="inputEmail" placeholder="correo@ejemplo.com">
+                                </div>
+                            </div>
+
+                            <div class="row mb-3">
+                                <label for="selectDestino" class="col-sm-3 col-form-label fw-bold">Destino</label>
+                                <div class="col-sm-9">
+                                    <select class="form-select" id="selectDestino">
+                                        <option selected>Selecciona una misión...</option>
+                                        <option value="1">Luna Base Alpha</option>
+                                        <option value="2">Marte Colony</option>
+                                        <option value="3">Vuelta Orbital</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                          
+                            <div class="d-flex justify-content-end gap-2">
+                                <button type="button" class="btn btn-danger">Cancelar</button>
+                                <button type="submit" class="btn btn-primary">Enviar Reserva</button>
+                            </div>
+                        </form>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <p>&copy; AstroVentures 2026 </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
